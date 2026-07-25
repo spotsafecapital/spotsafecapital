@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>$CHONK — Professional Elliott Wave Research by SpotSafeCapital</title>
+<meta name="description" content="SpotSafeCapital's Elliott Wave research and trading education platform. $CHONK is the Solana Token-Gated Access Token that unlocks premium analysis, education, and a private VIP trading community.">
+<meta name="theme-color" content="#070a10">
+
+<meta property="og:title" content="$CHONK — Professional Elliott Wave Research by SpotSafeCapital">
+<meta property="og:description" content="SpotSafeCapital's public research platform. Hold CHONK to unlock exclusive Elliott Wave analysis, premium trade setups, and a private trading community.">
+<meta property="og:image" content="/assets/images/logo.png">
+<meta property="og:type" content="website">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$CHONK — Professional Elliott Wave Research by SpotSafeCapital">
+<meta name="twitter:description" content="Elliott Wave research, trading education, and a private VIP community — built by SpotSafeCapital, powered by the CHONK utility token.">
+<meta name="twitter:image" content="/assets/images/logo.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "SpotSafeCapital",
+      "url": "https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink",
+      "jobTitle": "Founder, CHONK Ecosystem",
+      "sameAs": [
+        "https://x.com/chonkj39a",
+        "https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "name": "CHONK Ecosystem",
+      "url": "https://chonk.example",
+      "logo": "/assets/images/logo.png",
+      "founder": {
+        "@type": "Person",
+        "name": "SpotSafeCapital"
+      },
+      "sameAs": [
+        "https://x.com/chonkj39a",
+        "https://discord.gg/X9cCQRpAs"
+      ]
+    }
+  ]
+}
+</script>
+
+<link rel="icon" href="/assets/images/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#070a10',
+          panel: '#0d1119',
+          gold: {
+            50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 300: '#fcd34d',
+            400: '#fbbf24', 500: '#f59e0b', 600: '#d97706', 700: '#b45309'
+          },
+          blue: {
+            50: '#eef4ff', 100: '#dbe7ff', 200: '#b7cfff', 300: '#8db3ff',
+            400: '#5f93ff', 500: '#3d78f7', 600: '#2a5cd6', 700: '#1e46ab'
+          },
+          slate: {
+            750: '#1b2331'
+          }
+        },
+        fontFamily: {
+          display: ['"Space Grotesk"', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace']
+        },
+        boxShadow: {
+          glow: '0 0 70px -14px rgba(251, 191, 36, 0.45)',
+          'glow-sm': '0 0 30px -8px rgba(251, 191, 36, 0.5)',
+          'glow-blue': '0 0 70px -14px rgba(61, 120, 247, 0.45)'
+        }
+      }
+    }
+  }
+</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body class="bg-ink text-slate-300 font-body antialiased">
+
+<div class="grain-overlay" aria-hidden="true"></div>
+<div class="fixed inset-0 -z-10 bg-noise" aria-hidden="true"></div>
+
+<!-- ================= NAVIGATION ================= -->
+<header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300">
+  <nav class="mx-auto max-w-7xl px-3 sm:px-5 lg:px-7">
+    <div id="navInner" class="flex items-center justify-between h-16 md:h-20 rounded-b-2xl px-2 md:px-4 transition-all duration-300">
+      <a href="#home" class="flex items-center gap-2 shrink-0 group -ml-3 md:-ml-5">
+        <img src="/assets/images/logo.png" alt="$CHONK logo" width="40" height="40" class="rounded-full ring-2 ring-gold-400/40 group-hover:ring-gold-400 transition-all duration-300 shadow-glow-sm" loading="eager">
+        <span class="font-display font-700 text-lg md:text-xl tracking-wide text-slate-50">$CHONK</span>
+      </a>
+
+      <ul class="hidden lg:flex items-center justify-center flex-1 nav-menu-list text-sm font-medium text-slate-400 ml-6 lg:ml-8 xl:ml-10">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#founder" class="nav-link">Founder</a></li>
+        <li><a href="#research" class="nav-link">Research</a></li>
+        <li><a href="#utility" class="nav-link">Token-Gated Access</a></li>
+        <li><a href="#preview" class="nav-link">Analysis</a></li>
+        <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+        <li><a href="#whitepaper" class="nav-link">Whitepaper</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+      </ul>
+
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="#dashboard" class="btn-nav-ghost">Buy on DEX</a>
+        <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="btn-primary-sm">Unlock VIP</a>
+      </div>
+
+      <button id="menuBtn" aria-label="Open menu" aria-expanded="false" class="lg:hidden flex flex-col gap-1.5 p-2">
+        <span class="w-6 h-0.5 bg-gold-300 rounded-full transition-all" id="bar1"></span>
+        <span class="w-6 h-0.5 bg-gold-300 rounded-full transition-all" id="bar2"></span>
+        <span class="w-6 h-0.5 bg-gold-300 rounded-full transition-all" id="bar3"></span>
+      </button>
+    </div>
+
+    <div id="mobileMenu" class="lg:hidden hidden mt-2 rounded-2xl glass-panel px-6 py-6">
+      <ul class="flex flex-col gap-4 text-base font-semibold text-slate-200">
+        <li><a href="#home" class="mobile-link">Home</a></li>
+        <li><a href="#founder" class="mobile-link">Founder</a></li>
+        <li><a href="#research" class="mobile-link">Research</a></li>
+        <li><a href="#utility" class="mobile-link">Token-Gated Access</a></li>
+        <li><a href="#preview" class="mobile-link">Analysis</a></li>
+        <li><a href="#roadmap" class="mobile-link">Roadmap</a></li>
+        <li><a href="#whitepaper" class="mobile-link">Whitepaper</a></li>
+        <li><a href="#faq" class="mobile-link">FAQ</a></li>
+        <li class="pt-2 border-t border-white/10 mt-1">
+          <a href="#dashboard" class="mobile-link">Buy on DEX</a>
+        </li>
+        <li><a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="mobile-link">Unlock VIP</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section id="home" class="relative overflow-hidden pt-28 pb-28 md:pt-36 md:pb-36">
+  <div class="hero-glow-a" aria-hidden="true"></div>
+  <div class="hero-glow-b" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
+
+  <div class="mx-auto max-w-7xl px-6 lg:px-8 relative">
+    <div class="grid lg:grid-cols-[1fr_1.75fr] gap-14 xl:gap-20 items-center">
+      <div class="reveal-up text-center lg:text-left">
+
+         <h1 class="font-display font-700 text-4xl sm:text-5xl xl:text-6xl leading-[1.08] text-white mb-8">
+          Professional Token-Gated <span class="text-gradient-gold">Elliott Wave Research</span>
+        </h1>
+
+        <p class="text-slate-400 text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+          Hold at least 500,000 CHONK to unlock professional Elliott Wave research, trading education, market updates, and private VIP community access.
+        </p>
+
+        <div class="flex flex-row flex-wrap items-center gap-3 justify-center lg:justify-start mb-5">
+          <a href="#dashboard" class="btn-primary">
+            Buy on DEX
+          </a>
+          <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+            Unlock VIP
+          </a>
+        </div>
+
+        <a href="https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-medium text-gold-300 hover:text-gold-200 transition-colors">
+          View Latest Research
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </a>
+      </div>
+
+      <div class="reveal-up delay-2 relative mt-4 lg:mt-0 lg:-translate-y-6">
+        <div class="chart-glow" aria-hidden="true"></div>
+
+        <div class="hero-chart-card glass-panel rounded-3xl p-4 md:p-5 relative z-10">
+          <div class="flex items-center justify-between mb-4 px-1.5 pt-1">
+            <div class="flex items-center gap-2">
+              <img src="/assets/images/logo.png" alt="" width="22" height="22" class="rounded-full">
+              <span class="font-mono text-xs text-slate-300">Sample Elliott Wave Analysis</span>
+            </div>
+            <span class="live-pill"><span class="live-dot"></span> Sample Chart</span>
+          </div>
+
+          <div class="chart-image-wrap">
+            <img src="assets/images/sol-elliott-wave-analysis.png" alt="SOL/USDC daily Elliott Wave analysis chart with wave counts and Fibonacci targets, from TradingView" class="chart-analysis-img" loading="lazy">
+          </div>
+        </div>
+
+        <div class="vip-float-card glass-panel rounded-2xl p-4">
+          <p class="vip-float-title">🔒 Premium Elliott Wave Analysis</p>
+          <p class="vip-float-desc">Daily SOL/USD Analysis — Exclusive for CHONK Holders</p>
+          <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="vip-float-btn">Unlock VIP Access</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MEET THE FOUNDER (INTRO) ================= -->
+<section id="founder" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-5xl px-6 lg:px-8">
+    <div class="text-center mb-12 reveal-up">
+      <p class="eyebrow">Meet SpotSafeCapital</p>
+      <h2 class="section-title">Founder of the CHONK Ecosystem</h2>
+    </div>
+
+    <div class="reveal-up founder-card glass-panel">
+      <div class="founder-avatar" aria-hidden="true">
+        <img src="assets/images/ssclogo.png" alt="" width="128" height="128" loading="lazy">
+      </div>
+      <div>
+        <div class="founder-name-row mb-3">
+          <span class="font-display font-700 text-xl text-white">SpotSafeCapital</span>
+          <span class="founder-badge-verified">
+            <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+            Public Profile Linked
+          </span>
+        </div>
+
+        <p class="text-slate-400 leading-relaxed mb-4">
+          SpotSafeCapital is the public identity behind the CHONK ecosystem, focused on building a professional crypto research platform centered on Elliott Wave analysis, trading education, disciplined risk management, and long-term ecosystem development.
+        </p>
+
+        <p class="founder-subhead !mt-0">Mission</p>
+        <p class="text-slate-400 leading-relaxed mb-4">
+          To build long-term value through transparency, consistency, and continuous innovation rather than speculation — giving CHONK holders real, ongoing access to professional-grade market research.
+        </p>
+
+        <p class="founder-subhead">Research Philosophy</p>
+        <p class="text-slate-400 leading-relaxed">
+          Markets move in structured, repeatable patterns. SpotSafeCapital's approach pairs Elliott Wave theory with disciplined risk management — favoring probability and process over prediction, and education over hype.
+        </p>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer" class="btn-tertiary">View Binance</a>
+          <a href="https://x.com/chonkj39a" target="_blank" rel="noopener noreferrer" class="btn-tertiary">Follow on X</a>
+          <a href="#home" class="btn-tertiary">Visit Website</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="founder-subhead text-center mt-14 mb-6 reveal-up">Research Focus</p>
+    <div class="research-focus-grid reveal-up">
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-6 4 4 5-8 4 5"/></svg></span>
+        <span class="research-focus-label">Elliott Wave</span>
+      </div>
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4v16h16M4 12h16M4 8h10M4 16h6"/></svg></span>
+        <span class="research-focus-label">Fibonacci Analysis</span>
+      </div>
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>
+        <span class="research-focus-label">Risk Management</span>
+      </div>
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></span>
+        <span class="research-focus-label">Market Structure</span>
+      </div>
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 10c0-1.5 3-1.5 3 0s-3 1-3 2.5 3 1 3-.5"/></svg></span>
+        <span class="research-focus-label">Trading Psychology</span>
+      </div>
+      <div class="research-focus-card">
+        <span class="research-focus-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg></span>
+        <span class="research-focus-label">Long-Term Investing</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VERIFIED PUBLIC PROFILES ================= -->
+<section id="profiles" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-12 reveal-up">
+      <p class="eyebrow">Verified Public Profiles</p>
+      <h2 class="section-title">Where to Find SpotSafeCapital</h2>
+      <p class="text-slate-400 text-lg max-w-2xl mx-auto mt-4">Real, public, and consistent — the same identity across every platform behind the CHONK ecosystem.</p>
+    </div>
+
+    <!-- Binance — featured, ~2x larger than other cards -->
+    <a href="https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer" class="vprofile-featured vprofile-featured--xl reveal-up mb-3" aria-label="SpotSafeCapital public Binance profile">
+      <span class="vprofile-icon-lg">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 2.6-7.4 7.4L4.6 9.4 12 2zm7.4 7.4L22 12l-2.6 2.6L16.8 12l2.6-2.6zM12 9.4l2.6 2.6L12 14.6 9.4 12 12 9.4zM4.6 14.6L7.2 12l2.6 2.6L7.2 17.2l-2.6-2.6zM12 17.4l2.6 2.6L12 22.6l-2.6-2.6L12 17.4z"/></svg>
+      </span>
+      <span>
+        <span class="vprofile-featured-name">SpotSafeCapital</span>
+        <p class="vprofile-featured-sub">Public Binance Profile — Professional Crypto Presence</p>
+        <span class="vprofile-tag-row">
+          <span class="vprofile-tag">🟡 BINANCE</span>
+          <span class="vprofile-tag">VERIFIED IDENTITY</span>
+        </span>
+      </span>
+      <span class="btn-primary-sm">View Binance Profile</span>
+    </a>
+    <p class="vprofile-followline reveal-up">Follow SpotSafeCapital on Binance</p>
+    <p class="vprofile-disclaimer reveal-up mb-10">This links to SpotSafeCapital's public Binance profile. CHONK is an independent community project and is not affiliated with or endorsed by Binance.</p>
+
+    <div class="max-w-sm mx-auto">
+      <a href="https://x.com/chonkj39a" target="_blank" rel="noopener noreferrer" class="vprofile-card reveal-up delay-1" aria-label="Follow on X">
+        <span class="vprofile-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.4 8.4L23.3 22h-6.8l-5.3-6.9L5 22H1.9l7.9-9L1 2h7l4.8 6.3L18.9 2zm-1.2 18h1.9L7 4H5l12.7 16z"/></svg>
+        </span>
+        <span class="vprofile-card-name">𝕏 (Twitter)</span>
+        <ul class="vprofile-list">
+          <li>Market updates</li>
+          <li>Educational threads</li>
+          <li>Project announcements</li>
+        </ul>
+        <span class="btn-tertiary text-xs !px-4 !py-2 mt-auto">Follow on X</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHONK ================= -->
+<section id="why-chonk" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">The Ecosystem</p>
+      <h2 class="section-title">Why CHONK</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="reveal-up feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3 class="feature-title">Token-Gated Access</h3>
+        <p class="feature-desc">Instead of paying recurring subscriptions, simply hold CHONK to unlock premium services.</p>
+      </div>
+      <div class="reveal-up delay-1 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-6 4 4 5-8 4 5"/></svg></div>
+        <h3 class="feature-title">Professional Research</h3>
+        <p class="feature-desc">Daily Elliott Wave research published by SpotSafeCapital.</p>
+      </div>
+      <div class="reveal-up delay-2 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3 class="feature-title">Trading Education</h3>
+        <p class="feature-desc">Professional Elliott Wave education, market structure, trading psychology, and risk management.</p>
+      </div>
+      <div class="reveal-up delay-3 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3 class="feature-title">Private Community</h3>
+        <p class="feature-desc">Exclusive community for qualified holders.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY HOLD CHONK ================= -->
+<section id="why-hold" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-4xl px-6 lg:px-8">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">The Comparison</p>
+      <h2 class="section-title">Why Hold CHONK?</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="reveal-up glass-panel rounded-3xl p-8 md:p-10">
+        <p class="text-xs uppercase tracking-widest text-slate-500 font-mono mb-5">Traditional Subscription</p>
+        <ul class="space-y-4 text-slate-400 leading-relaxed">
+          <li class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✕</span> Monthly payment</li>
+          <li class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✕</span> Access expires after cancellation</li>
+          <li class="flex items-start gap-3"><span class="text-red-400 mt-0.5">✕</span> Payments cannot be recovered</li>
+        </ul>
+      </div>
+      <div class="reveal-up delay-1 glass-panel rounded-3xl p-8 md:p-10 border border-gold-400/20">
+        <p class="text-xs uppercase tracking-widest text-gold-300 font-mono mb-5">CHONK</p>
+        <ul class="space-y-4 text-slate-300 leading-relaxed">
+          <li class="flex items-start gap-3"><span class="text-gold-300 mt-0.5">✓</span> Hold 500,000 CHONK</li>
+          <li class="flex items-start gap-3"><span class="text-gold-300 mt-0.5">✓</span> Unlock premium access</li>
+          <li class="flex items-start gap-3"><span class="text-gold-300 mt-0.5">✓</span> Continue owning your tokens</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-slate-500 text-sm text-center mt-8 max-w-2xl mx-auto leading-relaxed">Holding CHONK unlocks access to the ecosystem's services. It does not represent an investment contract, and it does not promise or imply any price appreciation or financial return.</p>
+  </div>
+</section>
+
+<!-- ================= WHY TRUST CHONK ================= -->
+<section id="why-trust" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">Built on Substance</p>
+      <h2 class="section-title">Why Trust CHONK</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="reveal-up feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-6 4 4 5-8 4 5"/></svg></div>
+        <h3 class="feature-title">Professional Elliott Wave Research</h3>
+        <p class="feature-desc">Structured wave counts, not guesswork calls.</p>
+      </div>
+      <div class="reveal-up delay-1 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3 class="feature-title">Educational Content</h3>
+        <p class="feature-desc">Learn market structure and risk management, not just signals.</p>
+      </div>
+      <div class="reveal-up delay-2 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3 class="feature-title">Private VIP Community</h3>
+        <p class="feature-desc">A focused space for holders, not an open chat room.</p>
+      </div>
+      <div class="reveal-up delay-3 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <h3 class="feature-title">Token-Gated Access</h3>
+        <p class="feature-desc">Every feature ties back to real access, not hype.</p>
+      </div>
+      <div class="reveal-up feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg></div>
+        <h3 class="feature-title">Transparent Development</h3>
+        <p class="feature-desc">Locked allocations with public on-chain evidence.</p>
+      </div>
+      <div class="reveal-up delay-1 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div>
+        <h3 class="feature-title">Long-Term Vision</h3>
+        <p class="feature-desc">Built to compound value over time, not one launch cycle.</p>
+      </div>
+      <div class="reveal-up delay-2 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3 class="feature-title">Regular Market Updates</h3>
+        <p class="feature-desc">Consistent analysis, not sporadic posts.</p>
+      </div>
+      <div class="reveal-up delay-3 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3 class="feature-title">Continuous Development</h3>
+        <p class="feature-desc">The ecosystem is built to grow feature by feature.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DAILY RESEARCH ================= -->
+<section id="research" class="relative py-24 md:py-28 border-t border-white/5">
+  <div class="mx-auto max-w-4xl px-6 lg:px-8 text-center">
+    <div class="mb-10 reveal-up">
+      <p class="eyebrow">From SpotSafeCapital</p>
+      <h2 class="section-title">Daily Research</h2>
+    </div>
+
+    <p class="reveal-up text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed mb-3">
+      Professional Elliott Wave research is published daily through SpotSafeCapital.
+    </p>
+    <p class="reveal-up text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed mb-10">
+      Research is available on Binance Square and X.
+    </p>
+
+    <div class="reveal-up flex flex-wrap justify-center gap-4">
+      <a href="https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer" class="btn-primary">View Binance Research</a>
+      <a href="https://x.com/chonkj39a" target="_blank" rel="noopener noreferrer" class="btn-secondary">Follow on X</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= UTILITY ================= -->
+<section id="utility" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">The Ecosystem</p>
+      <h2 class="section-title">Token-Gated Access</h2>
+      <p class="text-slate-400 text-lg max-w-3xl mx-auto mt-4">CHONK is a Token-Gated Access token. Holding at least 500,000 CHONK unlocks premium services within the CHONK ecosystem.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+      <div class="reveal-up feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 17l5-6 4 4 5-8 4 5"/></svg></div>
+        <h3 class="feature-title">Elliott Wave Research</h3>
+        <p class="feature-desc">Professional Elliott Wave research unavailable on public social media.</p>
+      </div>
+      <div class="reveal-up delay-1 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
+        <h3 class="feature-title">Trading Education</h3>
+        <p class="feature-desc">Educational resources focused on Elliott Wave and risk management.</p>
+      </div>
+      <div class="reveal-up delay-2 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3 class="feature-title">Market Updates</h3>
+        <p class="feature-desc">Regular market updates alongside the daily research.</p>
+      </div>
+      <div class="reveal-up delay-3 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3 class="feature-title">Private VIP Community</h3>
+        <p class="feature-desc">Hold 500,000 CHONK to unlock the private VIP community.</p>
+      </div>
+      <div class="reveal-up delay-4 feature-card">
+        <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v16M4 12h16"/></svg></div>
+        <h3 class="feature-title">Future Premium Tools</h3>
+        <p class="feature-desc">Additional token-gated tools planned as the ecosystem grows.</p>
+      </div>
+    </div>
+
+    <div class="reveal-up text-center mt-16">
+      <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="btn-primary">Unlock VIP Access</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIP ACCESS ================= -->
+<section id="how-it-works" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-16 reveal-up">
+      <p class="eyebrow">Getting Started</p>
+      <h2 class="section-title">VIP Access</h2>
+      <p class="text-slate-400 text-lg max-w-2xl mx-auto mt-4">The real, current process — from acquiring CHONK to VIP access being activated.</p>
+    </div>
+
+    <div class="wave-timeline">
+      <div class="wave-timeline-line" aria-hidden="true"></div>
+      <div class="grid md:grid-cols-5 gap-8 md:gap-4">
+        <div class="reveal-up timeline-step">
+          <div class="timeline-node">1</div>
+          <h3 class="timeline-title">Buy CHONK on DEX</h3>
+          <p class="timeline-desc">Acquire 500,000 CHONK on Solana through your preferred DEX.</p>
+        </div>
+        <div class="reveal-up delay-1 timeline-step">
+          <div class="timeline-node">2</div>
+          <h3 class="timeline-title">Hold Required Amount</h3>
+          <p class="timeline-desc">Keep at least 500,000 CHONK in a self-custody wallet.</p>
+        </div>
+        <div class="reveal-up delay-2 timeline-step">
+          <div class="timeline-node">3</div>
+          <h3 class="timeline-title">Submit VIP Verification Form</h3>
+          <p class="timeline-desc">Fill out the official VIP verification form with your wallet details.</p>
+        </div>
+        <div class="reveal-up delay-3 timeline-step">
+          <div class="timeline-node">4</div>
+          <h3 class="timeline-title">Manual Wallet Verification</h3>
+          <p class="timeline-desc">The team manually verifies wallet ownership and holdings.</p>
+        </div>
+        <div class="reveal-up delay-4 timeline-step">
+          <div class="timeline-node timeline-node-gold">5</div>
+          <h3 class="timeline-title">VIP Access Activated</h3>
+          <p class="timeline-desc">Get added to the private VIP trading community.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-up glass-panel rounded-2xl px-6 py-5 md:px-8 md:py-6 max-w-3xl mx-auto mt-14 text-center">
+      <p class="text-slate-400 text-sm md:text-base leading-relaxed">Wallet verification is currently processed manually to ensure accurate holder validation. Automated verification is planned for a future ecosystem update.</p>
+    </div>
+
+    <div class="reveal-up text-center mt-10">
+      <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="btn-primary">Unlock VIP</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PREVIEW ANALYSIS ================= -->
+<section id="preview" class="relative py-24 md:py-32 border-t border-white/5 overflow-hidden">
+  <div class="hero-glow-b" aria-hidden="true"></div>
+  <div class="mx-auto max-w-6xl px-6 lg:px-8 relative">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">Members Only</p>
+      <h2 class="section-title">Exclusive Analysis</h2>
+      <p class="text-slate-400 text-lg max-w-2xl mx-auto mt-4">A glimpse of the wave counts and trade setups available for CHONK holders.</p>
+    </div>
+
+    <div class="reveal-up preview-frame glass-panel rounded-3xl p-4 md:p-8 relative">
+      <div class="flex items-center justify-between mb-4 flex-wrap gap-3">
+        <span class="font-mono text-xs text-slate-400">SOL / USD · Elliott Wave Count · 1D</span>
+        <span class="locked-pill">🔒 Available for CHONK Holders</span>
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden">
+        <svg viewBox="0 0 900 360" class="w-full h-auto blurred-chart">
+          <defs>
+            <linearGradient id="pfill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="#ffffff" stroke-opacity="0.05">
+            <line x1="0" y1="60" x2="900" y2="60"/><line x1="0" y1="120" x2="900" y2="120"/>
+            <line x1="0" y1="180" x2="900" y2="180"/><line x1="0" y1="240" x2="900" y2="240"/><line x1="0" y1="300" x2="900" y2="300"/>
+          </g>
+          <path d="M20,280 L120,190 L190,230 L320,90 L390,150 L470,60 L540,130 L620,40 L900,80 L900,360 L20,360 Z" fill="url(#pfill)" stroke="none"/>
+          <path d="M20,280 L120,190 L190,230 L320,90 L390,150 L470,60 L540,130 L620,40" fill="none" stroke="#fbbf24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M620,40 L700,110 L780,70 L900,80" fill="none" stroke="#3d78f7" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+          <g font-family="IBM Plex Mono, monospace" font-size="14" fill="#fef3c7">
+            <text x="120" y="178">1</text><text x="190" y="252">2</text><text x="320" y="78">3</text>
+            <text x="390" y="172">4</text><text x="470" y="48">5</text>
+          </g>
+        </svg>
+        <div class="preview-overlay">
+          <div class="lock-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="11" width="16" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          </div>
+          <p class="text-white font-display font-600 text-lg md:text-xl">Exclusive Analysis</p>
+          <p class="text-slate-400 text-sm max-w-xs mx-auto mt-1">Full wave count, invalidation levels, and targets — available for CHONK holders.</p>
+          <a href="https://forms.gle/W6G3G1UzG9shWPYR7" target="_blank" rel="noopener noreferrer" class="btn-primary mt-5 inline-flex">Unlock VIP Access</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRADING DASHBOARD (CA + TRUST) ================= -->
+<section id="dashboard" class="relative py-24 md:py-32 border-t border-white/5 trust-section overflow-hidden">
+  <div class="mx-auto max-w-5xl px-6 lg:px-8 text-center">
+    <p class="eyebrow reveal-up">Real-Time Data & Analysis</p>
+    <h2 class="reveal-up section-title">Trading Dashboard</h2>
+    <p class="text-slate-400 max-w-2xl mx-auto mb-8">Monitor $CHONK price, liquidity, and volume, and trade, track, and verify CHONK across the leading Solana trading and analytics platforms.</p>
+
+    <div class="reveal-up glass-panel rounded-2xl p-4 md:p-5 flex flex-col sm:flex-row items-center gap-3 max-w-3xl mx-auto mb-14">
+      <span class="text-xs uppercase tracking-widest text-slate-500 font-mono shrink-0">CA</span>
+      <code id="caAddress" class="flex-1 text-gold-300 text-sm md:text-base font-mono break-all select-all px-2">EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex</code>
+      <button id="copyCaBtn" type="button" class="btn-copy shrink-0 w-full sm:w-auto">
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        <span id="copyCaLabel">Copy Address</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="reveal-up glass-panel rounded-3xl overflow-hidden p-4 mb-16">
+      <div id="dexscreener-embed">
+       <div style="position: relative; width: 100%; height: 400px;">
+  <iframe
+    id="geckoterminal-embed"
+    title="GeckoTerminal Embed"
+    src="https://www.geckoterminal.com/solana/pools/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex?embed=1&info=0&swaps=0&light_chart=0&chart_type=market_cap&resolution=15m&bg_color=111827"
+    frameborder="0"
+    allow="clipboard-write"
+    allowfullscreen
+    style="width: 100%; height: 100%; ">
+  </iframe>
+</div>
+      </div>
+    </div>
+
+    <div class="text-center mb-10 reveal-up">
+      <p class="eyebrow">Ecosystem</p>
+      <h3 class="section-title !text-2xl md:!text-3xl">Trusted by the Solana Ecosystem</h3>
+    </div>
+
+    <a href="https://www.geckoterminal.com/solana/tokens/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-featured reveal-up" aria-label="CHONK on CoinGecko Terminal — Verified">
+      <span class="trust-featured-icon"><img src="assets/logos/Geckoterminal.png" alt="CoinGecko Terminal" loading="lazy" class="w-full h-full object-contain"></span>
+      <span class="trust-featured-body">
+        <span class="trust-featured-name">CoinGecko Terminal</span>
+        <span class="trust-featured-sub">Officially verified trading pair</span>
+      </span>
+      <span class="platform-card-badge">✓ Verified</span>
+    </a>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 mt-10">
+      <a href="https://dexscreener.com/solana/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up" aria-label="CHONK on DexScreener">
+        <span class="trust-card-icon"><img src="assets/logos/dexscreener.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">DexScreener</span>
+      </a>
+      <a href="https://birdeye.so/solana/token/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-1" aria-label="CHONK on Birdeye">
+        <span class="trust-card-icon"><img src="assets/logos/Birdeye.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Birdeye</span>
+      </a>
+      <a href="https://gmgn.ai/sol/token/solscan_EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-2" aria-label="CHONK on GMGN">
+        <span class="trust-card-icon"><img src="assets/logos/GMGN.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">GMGN</span>
+      </a>
+      <a href="https://photon-sol.tinyastro.io/en/lp/CTqSzMML2Kv7VAg4XmxdwRtDUhWytFPnjTNtsbUWAxLh?handle=328728245950b2f5e3d855" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-3" aria-label="CHONK on Photon">
+        <span class="trust-card-icon"><img src="assets/logos/photon.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Photon</span>
+      </a>
+      <a href="https://jup.ag/tokens/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-4" aria-label="CHONK on Jupiter">
+        <span class="trust-card-icon"><img src="assets/logos/Jupiter.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Jupiter</span>
+      </a>
+      <a href="https://dex.coinmarketcap.com/token/solana/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex/" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up" aria-label="CHONK on CoinMarketCap">
+        <span class="trust-card-icon"><img src="assets/logos/CoinMarketCap.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">CoinMarketCap</span>
+      </a>
+      <a href="https://www.dextools.io/app/solana/pair-explorer/CTqSzMML2Kv7VAg4XmxdwRtDUhWytFPnjTNtsbUWAxLh" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-1" aria-label="CHONK on DEXTools">
+        <span class="trust-card-icon"><img src="assets/logos/dextools.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">DEXTools</span>
+      </a>
+      <a href="https://v2.bubblemaps.io/map?address=EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex&chain=solana" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-2" aria-label="CHONK on Bubblemaps">
+        <span class="trust-card-icon"><img src="assets/logos/bubblemaps.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Bubblemaps</span>
+      </a>
+      <a href="https://rugcheck.xyz/tokens/EdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-3" aria-label="CHONK on Rugcheck">
+        <span class="trust-card-icon"><img src="assets/logos/rugcheck.jpg" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Rugcheck</span>
+      </a>
+      <a href="https://trade.padre.gg/sign-in?backToUrl=%2Ftrade%2Fsolana%2FEdPXiA54t763LsY1EUQtPjuD8XjBwz32HbVZXYh2cKex&rk=solscan" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up delay-4" aria-label="CHONK on Padre">
+        <span class="trust-card-icon"><img src="assets/logos/padre.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Padre</span>
+      </a>
+      <a href="https://www.dextools.io/app/solana/pair-explorer/CTqSzMML2Kv7VAg4XmxdwRtDUhWytFPnjTNtsbUWAxLh" target="_blank" rel="noopener noreferrer" class="trust-card reveal-up" aria-label="CHONK on Axiom">
+        <span class="trust-card-icon"><img src="assets/logos/axiom.png" alt="" loading="lazy"></span>
+        <span class="trust-card-name">Axiom</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOKENOMICS ================= -->
+<section id="tokenomics" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="text-center mb-16 reveal-up">
+      <p class="eyebrow">Allocation</p>
+      <h2 class="section-title">Tokenomics</h2>
+      <p class="text-slate-400 text-lg">Total Supply: <span class="text-gold-300 font-mono font-semibold">1,000,000,000 CHONK</span></p>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-[1.1fr_1.2fr_1.3fr] items-start">
+      <div class="reveal-up token-info-box glass-panel rounded-3xl p-8 space-y-6">
+        <div class="inline-flex items-center justify-center rounded-full bg-gold-400/10 px-4 py-2 text-sm font-semibold text-gold-100 tracking-wide">TOKEN INFORMATION</div>
+        <div class="space-y-6">
+          <div class="info-row"><span class="info-label">NETWORK</span><span class="info-value text-gold-300">Solana</span></div>
+          <div class="info-row"><span class="info-label">TOKEN NAME</span><span class="info-value text-gold-300">CHONK ($CHONK)</span></div>
+          <div class="info-row"><span class="info-label">TOTAL SUPPLY</span><span class="info-value text-gold-300">1,000,000,000</span></div>
+          <div class="info-row"><span class="info-label">TOKEN TYPE</span><span class="info-value text-blue-300">Token-Gated Access Token</span></div>
+        </div>
+        <div class="rounded-2xl bg-gold-400/8 border border-gold-400/20 p-5">
+          <p class="text-sm uppercase tracking-[0.25em] text-gold-100 mb-3 font-mono">Distribution style</p>
+          <p class="text-slate-300 leading-relaxed text-sm">A fair-launch structure with community reserve, locked liquidity, marketing funding, CEX reserve, and a small locked team share.</p>
+        </div>
+        <div class="grid grid-cols-1 gap-3">
+          <a href="https://www.solz.app/token/lock/A7rJByLH2UGreo3WkEhYBaBgRc49SVmQcvBoxevntBog?hidenav=1" target="_blank" rel="noopener noreferrer" class="lock-link">Team Allocation — Locked Evidence</a>
+          <a href="https://www.solz.app/token/lock/8ZVDkpvDoyDrgevv2rE9usUi6rx7agvFD5dpuRz9Fj5v?hidenav=1" target="_blank" rel="noopener noreferrer" class="lock-link">CEX Allocation — Locked Evidence</a>
+          <a href="https://www.solz.app/token/lock/BZaPRpJbjhg5Xeso6Mz4NBQhArgWB7HWJbFCo42S1Ju7?hidenav=1" target="_blank" rel="noopener noreferrer" class="lock-link">Community Allocation — Locked Evidence</a>
+          <a href="https://www.solz.app/token/lock/9w3FyxK7BPEwx2UKbkWdYxbvHJtsW7duWFJ9bCvCjnQS?hidenav=1" target="_blank" rel="noopener noreferrer" class="lock-link">Marketing Allocation — Locked Evidence</a>
+          <a href="https://www.solz.app/token/lock/6Dfbr7DiRdfSakBmD6qQnjNwe8p2b33Gow64aSJqmZfb?hidenav=1" target="_blank" rel="noopener noreferrer" class="lock-link">Liquidity Reserve — Locked Evidence</a>
+        </div>
+      </div>
+
+      <div class="reveal-up delay-1 flex items-center justify-center">
+        <div class="relative w-full max-w-sm aspect-square">
+          <canvas id="tokenomicsChart" class="w-full h-full"></canvas>
+          <div class="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
+            <span class="font-display font-700 text-3xl md:text-4xl text-gold-200">1B</span>
+            <span class="text-xs uppercase tracking-widest text-slate-500 font-mono">CHONK Supply</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal-up delay-2 allocation-card glass-panel rounded-3xl p-8 space-y-6">
+        <div class="inline-flex items-center justify-center rounded-full bg-gold-400/10 px-4 py-2 text-sm font-semibold text-gold-100 tracking-wide">TOKEN ALLOCATION</div>
+        <div class="allocation-table space-y-3">
+          <div class="allocation-row" style="--accent:#fbbf24">
+            <div><p class="allocation-title">COMMUNITY LAUNCH</p><p class="allocation-sub">300,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">30%</div>
+          </div>
+          <div class="allocation-row" style="--accent:#f59e0b">
+            <div><p class="allocation-title">LIQUIDITY (LOCKED)</p><p class="allocation-sub">Up to 240,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">Up to 24%</div>
+          </div>
+          <div class="allocation-row" style="--accent:#3d78f7">
+            <div><p class="allocation-title">COMMUNITY RESERVE (LOCKED)</p><p class="allocation-sub">250,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">25%</div>
+          </div>
+          <div class="allocation-row" style="--accent:#2a5cd6">
+            <div><p class="allocation-title">MARKETING</p><p class="allocation-sub">100,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">10%</div>
+          </div>
+          <div class="allocation-row" style="--accent:#1e46ab">
+            <div><p class="allocation-title">CEX RESERVE (LOCKED)</p><p class="allocation-sub">60,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">6%</div>
+          </div>
+          <div class="allocation-row" style="--accent:#5b6377">
+            <div><p class="allocation-title">TEAM (LOCKED)</p><p class="allocation-sub">50,000,000 CHONK</p></div>
+            <div class="allocation-pct font-mono">5%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROADMAP ================= -->
+<section id="roadmap" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="text-center mb-16 reveal-up">
+      <p class="eyebrow">What's Next</p>
+      <h2 class="section-title">Roadmap</h2>
+      <p class="text-slate-400 max-w-xl mx-auto mt-4">Building the CHONK trading ecosystem, one phase at a time.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="reveal-up glass-panel rounded-3xl p-8">
+        <p class="text-xs uppercase tracking-widest text-gold-300 font-mono mb-1">Phase 1</p>
+        <h3 class="font-display font-600 text-lg text-white mb-5">Foundation</h3>
+        <ul class="space-y-3 text-slate-400 leading-relaxed list-disc pl-5">
+          <li>Website</li>
+          <li>Whitepaper</li>
+          <li>Community launch</li>
+          <li>Token launch</li>
+          <li>Manual VIP verification</li>
+        </ul>
+      </div>
+      <div class="reveal-up delay-1 glass-panel rounded-3xl p-8">
+        <p class="text-xs uppercase tracking-widest text-gold-300 font-mono mb-1">Phase 2</p>
+        <h3 class="font-display font-600 text-lg text-white mb-5">Ecosystem Build-Out</h3>
+        <ul class="space-y-3 text-slate-400 leading-relaxed list-disc pl-5">
+          <li>VIP dashboard</li>
+          <li>Wallet verification portal</li>
+          <li>Premium education</li>
+          <li>Research archive</li>
+        </ul>
+      </div>
+      <div class="reveal-up delay-2 glass-panel rounded-3xl p-8">
+        <p class="text-xs uppercase tracking-widest text-gold-300 font-mono mb-1">Phase 3</p>
+        <h3 class="font-display font-600 text-lg text-white mb-5">Automation &amp; Growth</h3>
+        <ul class="space-y-3 text-slate-400 leading-relaxed list-disc pl-5">
+          <li>Automated wallet verification</li>
+          <li>Mobile dashboard</li>
+          <li>Additional premium tools</li>
+          <li>Community expansion</li>
+        </ul>
+      </div>
+    </div>
+    <p class="text-slate-500 text-sm text-center mt-8 max-w-2xl mx-auto leading-relaxed">Roadmap items reflect planned development and are not guaranteed. Timelines may change as the ecosystem evolves.</p>
+  </div>
+</section>
+
+<!-- ================= WHITEPAPER ================= -->
+<section id="whitepaper" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-6xl px-6 lg:px-8">
+    <div class="text-center mb-16 reveal-up">
+      <p class="eyebrow">The Foundation</p>
+      <h2 class="section-title">Whitepaper</h2>
+      <p class="text-slate-400 text-lg leading-relaxed max-w-3xl mx-auto mt-6">
+        CHONK is a Solana Token-Gated Access Token built around one goal: giving traders real access to professional Elliott Wave analysis, education, and a private trading community.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-6 mb-6">
+      <div class="reveal-up glass-panel rounded-3xl p-8 md:p-10">
+        <h3 class="text-2xl font-display font-600 text-gold-200 mb-4">Our Vision</h3>
+        <p class="text-slate-400 leading-relaxed mb-4">Build a trusted trading ecosystem powered by the CHONK Token-Gated Access.</p>
+        <p class="text-slate-400 leading-relaxed">Our vision is to create a platform where traders gain access to professional market insights, educational resources, and a collaborative community through the CHONK ecosystem — combining blockchain technology with premium trading intelligence for value that extends beyond speculation.</p>
+      </div>
+      <div class="reveal-up delay-1 glass-panel rounded-3xl p-8 md:p-10">
+        <h3 class="text-2xl font-display font-600 text-gold-200 mb-4">Our Mission</h3>
+        <p class="text-slate-400 leading-relaxed mb-4">Deliver real utility through exclusive market intelligence.</p>
+        <p class="text-slate-400 leading-relaxed">Our mission is to give CHONK holders access to premium Elliott Wave analysis, educational content, VIP trading discussions, and continuous market updates — built on transparency, long-term development, and disciplined trading.</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="reveal-up glass-panel rounded-3xl p-8 md:p-10">
+        <h3 class="text-2xl font-display font-600 text-gold-200 mb-5">Core Values</h3>
+        <ul class="space-y-4 text-slate-400 leading-relaxed">
+          <li><span class="font-semibold text-gold-300">Utility First</span> — Every feature is designed to provide measurable value to CHONK holders, not market hype.</li>
+          <li><span class="font-semibold text-gold-300">Community Driven</span> — The CHONK community is the foundation of our ecosystem, encouraging collaboration and knowledge sharing.</li>
+          <li><span class="font-semibold text-gold-300">Transparency</span> — Honest communication, consistent updates, and clear development milestones.</li>
+          <li><span class="font-semibold text-gold-300">Education</span> — Helping members understand market structure, Elliott Wave theory, and risk management.</li>
+          <li><span class="font-semibold text-gold-300">Long-Term Growth</span> — Continuous platform improvements, partnerships, and additional utilities for holders.</li>
+        </ul>
+      </div>
+      <div class="reveal-up delay-1 glass-panel rounded-3xl p-8 md:p-10">
+        <h3 class="text-2xl font-display font-600 text-gold-200 mb-5">Token-Gated Access</h3>
+        <p class="text-slate-400 leading-relaxed mb-4">CHONK grants holders access to exclusive trading resources within the CHONK ecosystem.</p>
+        <p class="text-slate-400 leading-relaxed mb-4">Holders who meet the required holding threshold unlock premium benefits, including:</p>
+        <ul class="space-y-3 text-slate-400 leading-relaxed list-disc pl-6">
+          <li>Exclusive Elliott Wave market analysis</li>
+          <li>Private VIP trading community</li>
+          <li>Premium trade setups and market scenarios</li>
+          <li>Educational content and trading resources</li>
+          <li>Regular market updates and macro analysis</li>
+          <li>Future premium tools and ecosystem utilities</li>
+        </ul>
+        <p class="text-slate-500 text-sm leading-relaxed mt-6">The required holding amount may be adjusted over time as the ecosystem evolves.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="relative py-24 md:py-32 border-t border-white/5">
+  <div class="mx-auto max-w-3xl px-6 lg:px-8">
+    <div class="text-center mb-14 reveal-up">
+      <p class="eyebrow">Questions</p>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div id="faqList" class="space-y-4"></div>
+  </div>
+</section>
+
+<!-- ================= COMMUNITY ================= -->
+<section id="community" class="relative py-24 md:py-32 border-t border-white/5 overflow-hidden">
+  <div class="hero-glow-a" aria-hidden="true"></div>
+  <div class="mx-auto max-w-4xl px-6 lg:px-8 text-center relative reveal-up">
+    <img src="/assets/images/logo.png" alt="" width="72" height="72" class="w-16 h-16 md:w-20 md:h-20 mx-auto rounded-full mb-8 shadow-glow-sm" loading="lazy">
+    <h2 class="font-display font-700 text-3xl md:text-5xl text-white mb-6">
+      Join the CHONK Trading Community
+    </h2>
+    <p class="text-slate-400 text-lg md:text-xl max-w-xl mx-auto mb-10">
+      Connect with traders, get market updates, and stay close to the CHONK ecosystem.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="https://linktr.ee/CHONKJ39" target="_blank" rel="noopener noreferrer" class="btn-secondary">🌐 Official Links</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="relative border-t border-white/5 py-16">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid md:grid-cols-[1.4fr_1fr_1fr] gap-10 mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="/assets/images/logo.png" alt="$CHONK logo" width="36" height="36" class="rounded-full" loading="lazy">
+          <span class="font-display font-600 text-lg text-white">$CHONK</span>
+        </div>
+        <p class="text-slate-500 text-sm leading-relaxed max-w-sm mb-1">Built by <span class="text-gold-300 font-semibold">SpotSafeCapital</span>.</p>
+        <p class="text-slate-500 text-sm leading-relaxed max-w-sm mb-4">A professional Elliott Wave research and trading education ecosystem on Solana.</p>
+        <p class="text-slate-500 text-sm leading-relaxed max-w-sm mb-1">Daily research is published by SpotSafeCapital through Binance Square and X.</p>
+        <p class="text-slate-500 text-sm leading-relaxed max-w-sm">This website serves as the permanent information hub for the CHONK ecosystem.</p>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Public Profiles</p>
+        <div class="footer-link-list">
+          <a href="https://app.binance.com/uni-qr/cpro/MaestroLambang?l=en&r=JZ5KD0IP&uc=web_square_share_link&us=copylink" target="_blank" rel="noopener noreferrer">Binance</a>
+          <a href="https://x.com/chonkj39a" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-title">Resources</p>
+        <div class="footer-link-list">
+          <a href="#whitepaper">Whitepaper</a>
+          <a href="#roadmap">Roadmap</a>
+          <a href="#faq">FAQ</a>
+          <button type="button" class="footer-link-btn" data-modal-open="privacy">Privacy Policy</button>
+          <button type="button" class="footer-link-btn" data-modal-open="terms">Terms of Service</button>
+          <button type="button" class="footer-link-btn" data-modal-open="risk">Risk Disclosure</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col md:flex-row items-center md:items-start justify-between gap-6 mb-8 pt-8 border-t border-white/5">
+      <p class="text-slate-500 text-xs md:text-sm leading-relaxed max-w-3xl">
+        Cryptocurrency investments involve high risk and market volatility. Always Do Your Own Research (DYOR). Nothing on this website constitutes financial or investment advice.
+      </p>
+      <div class="flex gap-4 shrink-0">
+        <a href="https://discord.gg/X9cCQRpAs" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="Discord">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor"><path d="M20.3 5.4A17.6 17.6 0 0 0 15.9 4c-.2.4-.4.8-.6 1.3-1.7-.3-3.5-.3-5.2 0-.1-.5-.3-.9-.6-1.3-1.6.3-3 .7-4.4 1.4C1.9 9 1.2 12.5 1.5 16c1.8 1.3 3.5 2.1 5.2 2.6.4-.6.8-1.2 1.1-1.9-.6-.2-1.2-.5-1.7-.9.1-.1.3-.2.4-.3 3.3 1.5 6.9 1.5 10.2 0 .1.1.3.2.4.3-.5.4-1.1.7-1.7.9.3.7.7 1.3 1.1 1.9 1.7-.5 3.4-1.3 5.2-2.6.4-4.2-.7-7.7-2.4-10.6zM8.7 13.8c-.8 0-1.5-.8-1.5-1.7s.7-1.7 1.5-1.7 1.5.8 1.5 1.7-.7 1.7-1.5 1.7zm6.6 0c-.8 0-1.5-.8-1.5-1.7s.7-1.7 1.5-1.7 1.5.8 1.5 1.7-.7 1.7-1.5 1.7z"/></svg>
+        </a>
+        <a href="https://x.com/chonkj39a" target="_blank" rel="noopener noreferrer" class="btn-icon" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="currentColor"><path d="M18.9 2H22l-7.4 8.4L23.3 22h-6.8l-5.3-6.9L5 22H1.9l7.9-9L1 2h7l4.8 6.3L18.9 2zm-1.2 18h1.9L7 4H5l12.7 16z"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="text-slate-600 text-xs font-mono">&copy; 2026 CHONK Ecosystem. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top" class="fixed bottom-6 right-6 z-40 w-11 h-11 rounded-full glass-panel flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300">
+  <svg class="w-5 h-5 text-gold-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<!-- ================= LEGAL MODALS ================= -->
+<div id="legalModalOverlay" class="modal-overlay" hidden>
+  <div id="legalModalBox" class="modal-box glass-panel" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+    <div class="modal-header">
+      <h3 id="legalModalTitle" class="modal-title"></h3>
+      <button type="button" id="legalModalClose" class="modal-close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="legalModalBody" class="modal-body"></div>
+  </div>
+</div>
+
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
